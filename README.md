@@ -1,6 +1,6 @@
 # Hey, I’m Michael 👋
 
-I like building things that are useful, fun, or sometimes both. A lot of my projects start because I notice a small problem, get curious, and think, “I could probably make something for that.”
+I like building things that are useful, fun, or sometimes both. I’m not building these to prove I can code. I know I can build them; what I care about is finding my own way to solve the problem. A lot of my projects start because I notice something that isn’t working the way I want, then come up with my own take on a fix.
 
 Some stay small. Some turn into “this should only take an afternoon” projects that, somehow, do not take one afternoon.
 
@@ -22,6 +22,6 @@ Some stay small. Some turn into “this should only take an afternoon” project
 - **[RuneLite Plugin Hub](https://github.com/mikeyf06/plugin-hub)** — external plugins for RuneLite
 - **[RuneScape Board-Game Editor](https://github.com/mikeyf06/runescape-boardgame-editor)** — a web app for marking up RuneScape board games
 
-There are plenty of other experiments and side projects around here too. The common thread is mostly that I had an idea, wanted to see if I could build it, and kept going until it did something useful.
+There are plenty of other experiments and side projects around here too. The common thread is mostly that I had an idea for how I’d solve something and kept going until it did something useful.
 
 Thanks for stopping by. If you find something useful—or spot something I should fix—let me know.
