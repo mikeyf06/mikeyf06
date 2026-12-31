@@ -1,6 +1,6 @@
 # Hey, I’m Michael 👋
 
-I like building things that are useful, fun, or sometimes both. I’m not building these to prove I can code. I know I can build them; what I care about is finding my own way to solve the problem. A lot of my projects start because I notice something that isn’t working the way I want, then come up with my own take on a fix.
+I like building things that are useful, fun, or sometimes both. A lot of my projects start when I notice something that isn’t working the way I want. I think about what I’d want instead, then build my own take on it.
 
 Some stay small. Some turn into “this should only take an afternoon” projects that, somehow, do not take one afternoon.
 
