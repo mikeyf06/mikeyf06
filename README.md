@@ -19,7 +19,6 @@ Some stay small. Some turn into “this should only take an afternoon” project
 - **Nudova**: a habit tracker
 - **Soccer Trainer**: an app with soccer drills to help younger players practice and improve
 - **GIMTrail**: an OSRS group-progression planner for goals, quests, gear, and diaries
-- **[RuneLite Plugin Hub](https://github.com/mikeyf06/plugin-hub)**: external plugins for RuneLite
 - **[RuneScape Board-Game Editor](https://github.com/mikeyf06/runescape-boardgame-editor)**: a web app for marking up RuneScape board games
 
 There are plenty of other experiments and side projects around here too. The common thread is mostly that I had an idea for how I’d solve something and kept going until it did something useful.
