@@ -16,8 +16,9 @@ Some stay small. Some turn into “this should only take an afternoon” project
 
 - **[Loose Ends](https://github.com/mikeyf06/loose-ends)**: pre-launch checks for vibe-coded apps, to catch things that are easy to miss before shipping
 - **Beadline**: a local-first desktop app for keeping long coding-agent tasks organized
-- **Nudova**: a habit tracker
-- **Soccer Trainer**: an app with soccer drills to help younger players practice and improve
+- **[Nudova](https://nudova.app/)**: a habit tracker with flexible routines and gentle nudges
+- **[Soccer Trainer](https://soccer-trainer.netlify.app/)**: daily soccer drills to help younger players practice and improve
+- **[Nestlyn](https://nestlyn.app/)**: a home organization app for managing projects, tasks, and shared plans
 - **GIMTrail**: an OSRS group-progression planner for goals, quests, gear, and diaries
 - **[RuneScape Board-Game Editor](https://github.com/mikeyf06/runescape-boardgame-editor)**: a web app for marking up RuneScape board games
 
