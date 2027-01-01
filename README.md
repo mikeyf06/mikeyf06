@@ -4,6 +4,12 @@ I like building things that are useful, fun, or sometimes both. A lot of my proj
 
 Some stay small. Some turn into “this should only take an afternoon” projects that, somehow, do not take one afternoon.
 
+## About me
+
+I’ve been developing software for over 12 years. Along the way I’ve worked in corporate roles, at startups, and at marketing agencies, with titles including Developer, Software Developer, Team Lead, and Director.
+
+That work has included internal CRMs, a lot of marketing sites, web apps, and medical-device software. Professionally I mostly work in the .NET stack. For personal projects, I tend to reach for JavaScript and TypeScript, with some Rust and Java mixed in when they fit.
+
 ## Stuff I build
 
 - Tools for working with AI coding agents
