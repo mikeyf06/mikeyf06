@@ -1,4 +1,4 @@
-# Hey, I’m Michael 👋
+# Hey, I’m Mike 👋
 
 I like building things that are useful, fun, or sometimes both. A lot of my projects start when I notice something that isn’t working the way I want. I think about what I’d want instead, then build my own take on it.
 
