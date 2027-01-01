@@ -25,7 +25,7 @@ That work has included internal CRMs, a lot of marketing sites, web apps, and me
 - **[Nudova](https://nudova.app/)**: a habit tracker with flexible routines and gentle nudges
 - **[Soccer Trainer](https://soccer-trainer.netlify.app/)**: daily soccer drills to help younger players practice and improve
 - **[Nestlyn](https://nestlyn.app/)**: a home organization app for managing projects, tasks, and shared plans
-- **GIMTrail**: an OSRS group-progression planner for goals, quests, gear, and diaries
+- **[GIMTrail](https://gimtrail.netlify.app/)**: an OSRS Group Ironman progression planner for goals, quests, gear, and diaries
 - **[RuneScape Board-Game Editor](https://github.com/mikeyf06/runescape-boardgame-editor)**: a web app for marking up RuneScape board games
 
 There are plenty of other experiments and side projects around here too. The common thread is mostly that I had an idea for how I’d solve something and kept going until it did something useful.
